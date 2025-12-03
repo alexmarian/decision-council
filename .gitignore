@@ -1,0 +1,5 @@
+/.env
+.idea/
+/decision-council
+/council_state.db
+/council_state.json.backup
